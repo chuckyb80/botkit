@@ -25,7 +25,7 @@
     "url": "https://github.com/howdyai/botkit.git"
   },
   "dependencies": {
-    "yeoman-generator": "5.6.1",
+    "yeoman-generator": "10.6.0",
     "underscore": "1.13.1"
   }
 }
